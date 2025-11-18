@@ -261,7 +261,7 @@ def import_and_merge_fbx_armature(context, *, dae_objs, dae_path, rig_name="", a
     return ret_objs
 
 def import_fbx(context, filepath, discard_types=('MESH', 'EMPTY'), apply_transforms=True):
-    if bpy.app.version <= (4, 4, 0):
+    if bpy.app.version <= (4, 4, 3):
         return import_whatever(
             context, 
             import_func=bpy.ops.import_scene.fbx,
